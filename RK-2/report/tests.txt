@@ -1,0 +1,8 @@
+test_g1_selects_libraries_starting_with_a (test_queries.QueryTests.test_g1_selects_libraries_starting_with_a) ... ok
+test_g2_sorts_libraries_by_max_pages (test_queries.QueryTests.test_g2_sorts_libraries_by_max_pages) ... ok
+test_g3_lists_shared_books_by_library (test_queries.QueryTests.test_g3_lists_shared_books_by_library) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
