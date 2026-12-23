@@ -1,0 +1,17 @@
+$ rustc main.rs -o lab6
+
+
+$ ./lab6
+До сортировки: [4, -30, 30, 100, -100, 123, 1, 0, -1, -4]
+После сортировки: [123, 100, -100, -30, 30, 4, -4, 1, -1, 0]
+
+$ rustc --test main.rs -o tests
+
+
+$ ./tests
+running 3 tests
+test tests::equal_keys_keep_order ... ok
+test tests::mixed_numbers ... ok
+test tests::smallest_integer ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

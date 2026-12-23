@@ -1,0 +1,47 @@
+$ python3 lab_python_fp/field.py
+['Ковёр', 'Диван']
+[{'title': 'Ковёр', 'price': 2000}, {'title': 'Диван'}, {'price': 0}]
+
+$ python3 lab_python_fp/gen_random.py
+[1, 1, 2, 1, 3]
+
+$ python3 lab_python_fp/unique.py
+['a', 'A', 'B', 'b']
+['a', 'B']
+[0, 1, 2]
+
+$ python3 lab_python_fp/sort.py
+[123, 100, -100, -30, 30, 4, -4, 1, -1, 0]
+[123, 100, -100, -30, 30, 4, -4, 1, -1, 0]
+
+$ python3 lab_python_fp/print_result.py
+test_1
+1
+test_2
+iu5
+test_3
+a = 1
+b = 2
+test_4
+1
+2
+
+$ python3 lab_python_fp/cm_timer.py
+time: 0.1050
+time: 0.2050
+
+$ python3 lab_python_fp/process_data.py sample.json
+f1
+Инженер
+Программист 1С
+Программист C#
+f2
+Программист 1С
+Программист C#
+f3
+Программист 1С с опытом Python
+Программист C# с опытом Python
+f4
+Программист 1С с опытом Python, зарплата 144223 руб.
+Программист C# с опытом Python, зарплата 104507 руб.
+time: 0.0001
